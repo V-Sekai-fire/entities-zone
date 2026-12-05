@@ -41,6 +41,9 @@
             "precision=double"
             "production=yes"
             "webgpu=no"
+            # It decodes with the operating system's media frameworks, which a browser does not have,
+            # and its texture path needs RenderingDevice.
+            "module_native_media_enabled=no"
           ];
         in
         pkgs.stdenv.mkDerivation {
